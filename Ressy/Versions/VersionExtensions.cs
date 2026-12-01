@@ -69,8 +69,7 @@ public static class VersionExtensions
         public void SetVersionInfo(VersionInfo versionInfo)
         {
             // If the resource already exists, reuse the same identifier
-            var identifier =
-                portableExecutable.TryGetVersionInfoResourceIdentifier()
+            var identifier = portableExecutable.TryGetVersionInfoResourceIdentifier()
                 ?? new ResourceIdentifier(ResourceType.Version, ResourceName.FromCode(1));
 
             portableExecutable.SetResource(new Resource(identifier, versionInfo.Serialize()));
@@ -92,8 +91,7 @@ public static class VersionExtensions
             var existingResource = portableExecutable.TryGetVersionInfoResource();
 
             // If the resource already exists, reuse the same identifier
-            var identifier =
-                existingResource?.Identifier
+            var identifier = existingResource?.Identifier
                 ?? new ResourceIdentifier(ResourceType.Version, ResourceName.FromCode(1));
 
             // If the resource already exists, use the data as base

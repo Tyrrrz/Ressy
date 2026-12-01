@@ -20,8 +20,7 @@ public static class StringTableExtensions
         /// </summary>
         public StringTableBlock ReadAsStringTableBlock()
         {
-            var blockId =
-                resource.Identifier.Name.Code
+            var blockId = resource.Identifier.Name.Code
                 ?? throw new InvalidOperationException(
                     "Cannot read resource as a string table block: "
                         + "the resource name is not an ordinal."

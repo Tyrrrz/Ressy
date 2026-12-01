@@ -75,8 +75,7 @@ public static class ManifestExtensions
         public void SetManifest(string manifest, Encoding? encoding = null)
         {
             // If the resource already exists, reuse the same identifier
-            var identifier =
-                portableExecutable.TryGetManifestResourceIdentifier()
+            var identifier = portableExecutable.TryGetManifestResourceIdentifier()
                 ?? new ResourceIdentifier(ResourceType.Manifest, ResourceName.FromCode(1));
 
             portableExecutable.SetResource(
