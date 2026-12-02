@@ -5,13 +5,12 @@ using AwesomeAssertions;
 using PowerKit;
 using Ressy.Icons;
 using Ressy.Tests.Utils.Extensions;
-using Xunit;
 
 namespace Ressy.Tests;
 
 public class IconSpecs
 {
-    [Fact]
+    [Test]
     public void I_can_set_the_icon()
     {
         // Arrange
@@ -81,7 +80,7 @@ public class IconSpecs
         }
     }
 
-    [Fact]
+    [Test]
     public void I_can_remove_the_icon()
     {
         // Arrange

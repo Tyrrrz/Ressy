@@ -2,13 +2,12 @@ using System.IO;
 using AwesomeAssertions;
 using PowerKit;
 using Ressy.Manifests;
-using Xunit;
 
 namespace Ressy.Tests;
 
 public class ManifestSpecs
 {
-    [Fact]
+    [Test]
     public void I_can_get_the_manifest()
     {
         // Arrange
@@ -24,7 +23,7 @@ public class ManifestSpecs
         manifest.Should().Contain("assemblyIdentity");
     }
 
-    [Fact]
+    [Test]
     public void I_can_set_the_manifest()
     {
         // Arrange
@@ -54,7 +53,7 @@ public class ManifestSpecs
         portableExecutable.GetManifest().Should().Be(manifest);
     }
 
-    [Fact]
+    [Test]
     public void I_can_remove_the_manifest()
     {
         // Arrange

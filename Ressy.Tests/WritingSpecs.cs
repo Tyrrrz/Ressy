@@ -3,13 +3,12 @@ using System.Globalization;
 using System.IO;
 using AwesomeAssertions;
 using PowerKit;
-using Xunit;
 
 namespace Ressy.Tests;
 
 public class WritingSpecs
 {
-    [Fact]
+    [Test]
     public void I_can_add_a_resource()
     {
         // Arrange
@@ -39,7 +38,7 @@ public class WritingSpecs
         portableExecutable.GetResource(identifier).Data.Should().Equal(1, 2, 3, 4, 5);
     }
 
-    [Fact]
+    [Test]
     public void I_can_add_a_resource_with_a_non_standard_ordinal_type()
     {
         // Arrange
@@ -72,7 +71,7 @@ public class WritingSpecs
         portableExecutable.GetResource(identifier).Data.Should().Equal(1, 2, 3, 4, 5);
     }
 
-    [Fact]
+    [Test]
     public void I_can_add_a_resource_with_a_non_ordinal_type()
     {
         // Arrange
@@ -105,7 +104,7 @@ public class WritingSpecs
         portableExecutable.GetResource(identifier).Data.Should().Equal(1, 2, 3, 4, 5);
     }
 
-    [Fact]
+    [Test]
     public void I_can_add_a_resource_with_a_non_ordinal_name()
     {
         // Arrange
@@ -138,7 +137,7 @@ public class WritingSpecs
         portableExecutable.GetResource(identifier).Data.Should().Equal(1, 2, 3, 4, 5);
     }
 
-    [Fact]
+    [Test]
     public void I_can_add_a_resource_with_a_non_ordinal_type_and_non_ordinal_name()
     {
         // Arrange
@@ -171,7 +170,7 @@ public class WritingSpecs
         portableExecutable.GetResource(identifier).Data.Should().Equal(1, 2, 3, 4, 5);
     }
 
-    [Fact]
+    [Test]
     public void I_can_add_a_resource_with_a_custom_language()
     {
         // Arrange
@@ -205,7 +204,7 @@ public class WritingSpecs
         portableExecutable.GetResource(identifier).Data.Should().Equal(1, 2, 3, 4, 5);
     }
 
-    [Fact]
+    [Test]
     public void I_can_overwrite_a_specific_resource()
     {
         // Arrange
@@ -234,7 +233,7 @@ public class WritingSpecs
         portableExecutable.GetResource(identifier).Data.Should().Equal(1, 2, 3, 4, 5);
     }
 
-    [Fact]
+    [Test]
     public void I_can_remove_a_specific_resource()
     {
         // Arrange
@@ -261,7 +260,7 @@ public class WritingSpecs
             );
     }
 
-    [Fact]
+    [Test]
     public void I_can_remove_all_resources()
     {
         // Arrange
@@ -277,7 +276,7 @@ public class WritingSpecs
         portableExecutable.GetResourceIdentifiers().Should().BeEmpty();
     }
 
-    [Fact]
+    [Test]
     public void I_cannot_modify_resources_in_a_read_only_file()
     {
         // Arrange

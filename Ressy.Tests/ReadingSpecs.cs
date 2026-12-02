@@ -4,14 +4,12 @@ using System.Linq;
 using System.Text;
 using AwesomeAssertions;
 using PowerKit;
-using Xunit;
-using Xunit.Abstractions;
 
 namespace Ressy.Tests;
 
-public class ReadingSpecs(ITestOutputHelper testOutput)
+public class ReadingSpecs
 {
-    [Fact]
+    [Test]
     public void I_can_get_a_list_of_resource_identifiers()
     {
         // Arrange
@@ -103,12 +101,10 @@ public class ReadingSpecs(ITestOutputHelper testOutput)
                 ),
             ]);
 
-        testOutput.WriteLine(
-            string.Join(Environment.NewLine, identifiers.Select(i => i.ToString()))
-        );
+        Console.WriteLine(string.Join(Environment.NewLine, identifiers.Select(i => i.ToString())));
     }
 
-    [Fact]
+    [Test]
     public void I_can_get_a_specific_resource()
     {
         // Arrange
@@ -126,7 +122,7 @@ public class ReadingSpecs(ITestOutputHelper testOutput)
         resource.ReadAsString(Encoding.UTF8).Should().Contain("assemblyIdentity");
     }
 
-    [Fact]
+    [Test]
     public void I_can_try_to_get_a_non_existing_resource_and_receive_null_instead()
     {
         // Arrange
