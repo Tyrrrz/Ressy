@@ -2,13 +2,12 @@ using System.IO;
 using AwesomeAssertions;
 using PowerKit;
 using Ressy.Strings;
-using Xunit;
 
 namespace Ressy.Tests;
 
 public class StringSpecs
 {
-    [Fact]
+    [Test]
     public void I_can_get_the_string_table()
     {
         // Arrange
@@ -30,7 +29,7 @@ public class StringSpecs
         stringTable.GetString(18).Should().Be("Beep blop boop");
     }
 
-    [Fact]
+    [Test]
     public void I_can_get_the_string_table_in_a_specific_language()
     {
         // Arrange
@@ -52,7 +51,7 @@ public class StringSpecs
         stringTable.GetString(18).Should().Be("Bip blop boup");
     }
 
-    [Fact]
+    [Test]
     public void I_can_set_the_string_table()
     {
         // Arrange
@@ -75,7 +74,7 @@ public class StringSpecs
         portableExecutable.GetStringTable().Should().BeEquivalentTo(stringTable);
     }
 
-    [Fact]
+    [Test]
     public void I_can_set_the_string_table_in_a_specific_language()
     {
         // Arrange
@@ -98,7 +97,7 @@ public class StringSpecs
         portableExecutable.GetStringTable(new Language(1036)).Should().BeEquivalentTo(stringTable);
     }
 
-    [Fact]
+    [Test]
     public void I_can_modify_the_string_table()
     {
         // Arrange
@@ -137,7 +136,7 @@ public class StringSpecs
             .Be("Beep blop boop");
     }
 
-    [Fact]
+    [Test]
     public void I_can_remove_the_string_table()
     {
         // Arrange

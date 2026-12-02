@@ -5,13 +5,12 @@ using System.IO;
 using AwesomeAssertions;
 using PowerKit;
 using Ressy.Versions;
-using Xunit;
 
 namespace Ressy.Tests;
 
 public class VersionInfoSpecs
 {
-    [Fact]
+    [Test]
     public void I_can_get_the_version_info()
     {
         // Arrange
@@ -57,7 +56,7 @@ public class VersionInfoSpecs
             );
     }
 
-    [Fact]
+    [Test]
     public void I_can_set_the_version_info()
     {
         // Arrange
@@ -110,7 +109,7 @@ public class VersionInfoSpecs
         }
     }
 
-    [Fact]
+    [Test]
     public void I_can_modify_the_version_info()
     {
         // Arrange
@@ -195,7 +194,7 @@ public class VersionInfoSpecs
         }
     }
 
-    [Fact]
+    [Test]
     public void I_can_remove_the_version_info()
     {
         // Arrange
